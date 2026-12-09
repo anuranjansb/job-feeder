@@ -1,0 +1,7 @@
+- Fixed min_years to read nums[0] instead of nums[-1] so ranges like 0-2 yrs and 1-3 years are judged by minimum years.
+- Lowercased city input before CITY_ALIASES lookup in normalize_city so mixed-case cities (Bangalore, PUNE) normalize properly.
+- Made dedupe case-insensitive across company, title, and normalized city so duplicate posts collapse cleanly.
+- Left tests/test_feed.py untouched and confirmed all existing tests pass.
+- Added search(jobs, city=None, role_contains=None, fresher_only=True) sorted newest first, plus GET /jobs (app.py) and index.html.
+- Did not complete a live cloud deployment yet due to time/push setup constraints.
+- Threw away complex fuzzy-search scoring and multi-page framework setup to keep the implementation simple and inspectable.
